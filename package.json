@@ -1,0 +1,9 @@
+{
+  "name": "offline-games-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline Games with a real online matchmaking server. No dependencies.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
